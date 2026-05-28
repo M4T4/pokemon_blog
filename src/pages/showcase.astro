@@ -1,5 +1,4 @@
 ---
-import { showcase } from "@/data/showcase";
 import PageLayout from "@/layouts/Base.astro";
 import { Schema } from "astro-seo-schema";
 
@@ -17,40 +16,9 @@ const siteUrl = (path: string) => new URL(path, Astro.site).toString();
 				name: "Home",
 				item: siteUrl("/"),
 			},
-			{
-				"@type": "ListItem",
-				position: 2,
-				name: "Showcase",
-				item: siteUrl("/showcase"),
-			},
 		],
 	}}
 />
-
-<PageLayout meta={{ title: "Showcase" }}>
-	<section class="work" aria-labelledby="work-label">
-		<div class="section-label" id="work-label">Showcase</div>
-		<p class="intro">
-			A handful of projects I've built.
-		</p>
-		<ul class="work-list">
-			{
-				showcase.map((item) => (
-					<li>
-						<a href={item.href} rel="noreferrer" target="_blank">
-							<div class="head">
-								<span class="name">{item.name}</span>
-								<span class="stack">{item.stack}</span>
-								{item.badge && <span class="badge">{item.badge}</span>}
-							</div>
-							<p>{item.desc}</p>
-						</a>
-					</li>
-				))
-			}
-		</ul>
-	</section>
-</PageLayout>
 
 <style>
 	.work {

@@ -2,7 +2,7 @@ import type { SiteConfig } from "@/types";
 import type { AstroExpressiveCodeOptions } from "astro-expressive-code";
 
 export const siteConfig: SiteConfig = {
-	author: "Your Name",
+	author: "Brandon/Efren",
 	date: {
 		locale: "en-US",
 		options: {
@@ -12,14 +12,14 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	description:
-		"A minimal personal blog & writing space, built with Astro. Notes on whatever I happen to be thinking about — usually some mix of code, design, and the occasional half-formed idea. Replace this paragraph in src/site.config.ts to make the site your own.",
+		"Pokémon TCG competitivo: análisis del meta, estrategias, decks, guías y todo lo relacionado con el juego competitivo de Pokémon TCG",
 	lang: "en-US",
 	ogLocale: "en_US",
 	sortPostsByUpdatedDate: false,
-	title: "Astro Sienna",
+	title: "PokeBlahg",
 	hideThemeCredit: false,
 	profile: {
-		name: "John Doe",
+		name: "Brandon",
 		email: "john@example.com",
 		github: "https://github.com/example",
 		linkedin: "https://www.linkedin.com/in/example/",
@@ -46,19 +46,15 @@ export const siteConfig: SiteConfig = {
 export const menuLinks: { path: string; title: string }[] = [
 	{
 		path: "/",
-		title: "Home",
+		title: "Inicio",
 	},
 	{
 		path: "/posts/",
-		title: "Posts",
-	},
-	{
-		path: "/showcase/",
-		title: "Showcase",
+		title: "Artículos",
 	},
 	{
 		path: "/about/",
-		title: "About",
+		title: "Nosotros",
 	},
 ];
 
